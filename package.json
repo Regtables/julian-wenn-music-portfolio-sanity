@@ -15,10 +15,13 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/vision": "^4.6.0",
+    "@sanity/vision": "^4.9.0",
+    "lucide-react": "^0.542.0",
+    "node": "^22.19.0",
+    "nvm": "^0.0.4",
     "react": "^19.1",
     "react-dom": "^19.1",
-    "sanity": "^4.6.0",
+    "sanity": "^4.9.0",
     "styled-components": "^6.1.18"
   },
   "devDependencies": {
